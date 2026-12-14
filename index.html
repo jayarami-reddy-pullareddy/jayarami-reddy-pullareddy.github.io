@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jayarami Reddy Pullareddy</title>
+<meta name="claude:search" content="A one-page personal website for an SAP S/4HANA finance professional with an AI theme. Dark navy page with cyan highlights and a faint network graphic, a portrait photo, focus areas, a career timeline from 2006 to today, book technical-review credits, selected open preprints, judging roles, certifications and links to LinkedIn and ORCID. Similar to a modern consultant portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one dark world. Hero with a faint network graphic, then ruled cards and a timeline on a left spine. */
+:root{
+  --bg:#0a101c; --surface:#101a2b; --line:#1f2d45; --text:#e8eef7; --muted:#93a3bc; --accent:#38d5f5; --accent2:#8b7cff;
+  --display:"Manrope",system-ui,sans-serif; --body:"Manrope",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.65}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+h1,h2,h3{text-wrap:balance;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+</style>
+</head>
+<body>
+
+<header>
+<style>
+header{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(900px 380px at 85% -10%,rgba(56,213,245,.16),transparent 60%),radial-gradient(700px 360px at 10% 110%,rgba(139,124,255,.14),transparent 60%),var(--bg)}
+.net{position:absolute;right:-40px;top:0;width:520px;max-width:80%;height:100%;opacity:.5;pointer-events:none}
+.hero{position:relative;display:grid;grid-template-columns:150px 1fr;gap:34px;align-items:center;padding:64px 20px 56px}
+.avatar{width:150px;height:150px;border-radius:50%;padding:3px;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.avatar div,.avatar img{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;background:var(--surface);font-weight:800;font-size:44px;letter-spacing:.02em;color:var(--text);object-fit:cover}
+.tag{display:inline-block;font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(56,213,245,.4);background:rgba(56,213,245,.08);padding:5px 11px;border-radius:999px;margin:0 0 16px}
+h1{font-weight:800;font-size:clamp(32px,6vw,54px);line-height:1.08;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.headline{font-size:19px;color:var(--muted);max-width:56ch;margin:14px 0 22px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;font-weight:600;font-size:15px;text-decoration:none;color:var(--text);border:1px solid var(--line);background:rgba(16,26,43,.8);padding:9px 16px;border-radius:8px;transition:border-color .2s,transform .2s}
+.btn:hover{border-color:var(--accent);transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(90deg,var(--accent),#5aa8ff);color:#04202a;border-color:transparent}
+.loc{font-family:var(--mono);font-size:13px;color:var(--muted);margin:18px 0 0}
+@media (max-width:640px){.hero{grid-template-columns:1fr;padding-top:44px}.avatar{width:110px;height:110px}.avatar div{font-size:34px}}
+</style>
+<svg class="net" viewBox="0 0 520 360" aria-hidden="true" fill="none" stroke="#38d5f5" stroke-width="1">
+  <g opacity=".55">
+    <path d="M60 60L180 40L300 90L420 50L480 130"/>
+    <path d="M60 60L110 170L240 190L300 90"/>
+    <path d="M110 170L90 290L220 310L240 190"/>
+    <path d="M240 190L360 230L300 90"/>
+    <path d="M360 230L420 50"/><path d="M360 230L470 300L480 130"/>
+    <path d="M220 310L360 230"/><path d="M180 40L240 190"/>
+  </g>
+  <g fill="#0a101c" stroke="#38d5f5">
+    <circle cx="60" cy="60" r="5"/><circle cx="180" cy="40" r="4"/><circle cx="300" cy="90" r="6"/>
+    <circle cx="420" cy="50" r="4"/><circle cx="480" cy="130" r="5"/><circle cx="110" cy="170" r="5"/>
+    <circle cx="240" cy="190" r="7"/><circle cx="90" cy="290" r="4"/><circle cx="220" cy="310" r="5"/>
+    <circle cx="360" cy="230" r="6"/><circle cx="470" cy="300" r="4"/>
+  </g>
+  <g fill="#8b7cff" stroke="none"><circle cx="300" cy="90" r="2.5"/><circle cx="240" cy="190" r="3"/><circle cx="360" cy="230" r="2.5"/></g>
+</svg>
+<div class="wrap hero">
+    <div class="avatar"><img src="data:image/jpeg;base64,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" alt="Portrait of Jayarami Reddy Pullareddy" width="150" height="150"></div>
+  <div>
+    <p class="tag">AI in ERP finance</p>
+    <h1><span>Jayarami Reddy</span> Pullareddy</h1>
+    <p class="headline">Enterprise finance transformation leader in SAP S/4HANA Finance, Project System and Treasury, researching governed AI for accounting.</p>
+    <div class="links">
+      <a class="btn primary" href="https://www.linkedin.com/in/jayarami-reddy-pullareddy/">LinkedIn</a>
+      <a class="btn" href="https://orcid.org/0009-0000-7958-3736">ORCID</a>
+    </div>
+    <p class="loc">Cincinnati Metropolitan Area</p>
+  </div>
+</div>
+</header>
+
+<main class="wrap">
+
+<section id="about">
+<style>
+section{padding:44px 0 8px}
+h2{font-family:var(--mono);font-weight:500;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 20px;display:flex;align-items:center;gap:12px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+#about p{margin:0 0 14px;max-width:68ch;color:#cdd8e8}
+</style>
+<h2>About</h2>
+<p>I have worked in SAP finance since 2006, across general ledger, controlling, project system and treasury. My work covers greenfield S/4HANA implementations with Fiori, system conversions and Record to Report (R2R) delivery for large manufacturing, commodities and consumer brands.</p>
+<p>Since December 2024 I have been a Solution Delivery Manager for R2R at ADM. I also write about how AI can support accounting in SAP S/4HANA while keeping posting decisions explainable, reviewable and traceable.</p>
+</section>
+
+<section id="focus">
+<style>
+.focus{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.card h3{font-size:16.5px;font-weight:700;margin-bottom:6px}
+.card p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.55}
+.card .n{font-family:var(--mono);font-size:12px;color:var(--accent2);margin-bottom:10px;display:block}
+</style>
+<h2>Focus areas</h2>
+<div class="focus">
+  <div class="card"><span class="n">01</span><h3>Enterprise finance transformation</h3><p>S/4HANA Finance programs, from design through go-live and support.</p></div>
+  <div class="card"><span class="n">02</span><h3>Record to Report</h3><p>Closing, ledgers and controls in large multinational environments.</p></div>
+  <div class="card"><span class="n">03</span><h3>Governed AI in finance</h3><p>Explainable journal-entry checks, policy-driven ledger decisions and traceable close.</p></div>
+</div>
+</section>
+
+<section id="experience">
+<style>
+.tl{position:relative;margin:0;padding:0 0 0 26px;list-style:none;border-left:1px solid var(--line)}
+.tl li{position:relative;padding:0 0 26px}
+.tl li::before{content:"";position:absolute;left:-32px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.tl li:first-child::before{background:var(--accent);box-shadow:0 0 0 4px rgba(56,213,245,.18)}
+.when{font-family:var(--mono);font-size:12.5px;color:var(--muted);letter-spacing:.02em}
+.tl h3{font-size:18px;font-weight:700;margin:2px 0 0}
+.org{color:var(--accent);font-weight:600;font-size:15px;margin:2px 0 6px}
+.tl p{margin:0;color:#cdd8e8;font-size:16px;max-width:64ch}
+</style>
+<h2>Experience</h2>
+<ul class="tl">
+  <li><div class="when">DEC 2024 – PRESENT</div><h3>Solution Delivery Manager, Record to Report</h3><div class="org">ADM</div></li>
+  <li><div class="when">SEP 2020 – NOV 2024</div><h3>SAP S/4HANA Analyst, Finance (FI/CO/PS/TR)</h3><div class="org">ADM · Erlanger, Kentucky</div><p>S/4HANA 1909 greenfield implementation with SAP Fiori for a multinational food processing and commodities trading company.</p></li>
+  <li><div class="when">DEC 2017 – SEP 2020</div><h3>Principal Consultant, SAP FI/CO and S/4HANA Central Finance</h3><div class="org">Wipro · Portland, Oregon</div><p>S/4HANA 1809 greenfield implementation with Fiori for a fashion and apparel business, a 1709 hybrid implementation, and centralized master data governance across SAP and non-SAP applications.</p></li>
+  <li><div class="when">JUL 2015 – NOV 2017</div><h3>Lead Consultant, SAP FI/CO/PS</h3><div class="org">Wipro · Bengaluru</div><p>Full-lifecycle SAP Finance implementations, from requirements and design to go-live and production support.</p></li>
+  <li><div class="when">OCT 2010 – MAY 2015</div><h3>Senior Consultant and Team Lead, SAP FI/CO/TR</h3><div class="org">Capgemini · Bangalore</div><p>Led SAP Finance and Controlling delivery across large implementations, upgrades and multi-country rollouts.</p></li>
+  <li><div class="when">DEC 2007 – OCT 2010</div><h3>Business Analyst, SAP FI/CO</h3><div class="org">GE Water &amp; Process Technologies · Bangalore</div><p>Designed finance process flows and business blueprints, and supported configuration and change requests across geographies.</p></li>
+  <li><div class="when">MAR 2006 – DEC 2007</div><h3>Analyst Programmer, SAP FI/CO</h3><div class="org">Syntel · Chennai</div><p>Configured general ledger, receivables, payables, asset accounting, product costing and profitability analysis.</p></li>
+</ul>
+</section>
+
+<section id="publications">
+<style>
+.pubs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.pubs li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 20px;display:grid;grid-template-columns:1fr auto;gap:4px 18px;align-items:start}
+.pubs h3{font-size:16.5px;font-weight:700;line-height:1.4}
+.pubs h3 a{color:var(--text);text-decoration-color:rgba(56,213,245,.5)}
+.pubs p{grid-column:1;margin:0;color:var(--muted);font-size:15px}
+.pubs .kind{grid-row:1;grid-column:2;font-family:var(--mono);font-size:12px;color:var(--accent2);border:1px solid rgba(139,124,255,.4);padding:3px 9px;border-radius:999px;white-space:nowrap}
+.sub{font-size:14.5px;color:var(--muted);margin:-8px 0 18px;max-width:68ch}
+@media (max-width:560px){.pubs li{grid-template-columns:1fr}.pubs .kind{grid-row:auto;grid-column:1;justify-self:start;margin-bottom:6px}}
+</style>
+<h2>Books and technical review</h2>
+<ul class="pubs">
+  <li><h3><a href="https://doi.org/10.1007/979-8-8688-2685-6">Reinventing Enterprise with SAP Business AI</a></h3><span class="kind">Technical reviewer</span><p>Apress, Springer Nature, 2026.</p></li>
+  <li><h3><a href="https://www.packtpub.com/en-us/product/learning-spring-boot-4-9781807427108">Learning Spring Boot 4, Fourth Edition</a></h3><span class="kind">Technical reviewer</span><p>Packt Publishing, 2026.</p></li>
+</ul>
+</section>
+
+<section id="research">
+<h2>Selected research</h2>
+<p class="sub">Open preprints on Zenodo on governed AI for ERP finance. Preprints are not peer reviewed. All 22 works are on <a href="https://orcid.org/0009-0000-7958-3736">ORCID</a>.</p>
+<ul class="pubs">
+  <li><h3><a href="https://doi.org/10.5281/zenodo.19208727">Intelligent Financial Posting Framework (IFPF): A Unified AI/ML Framework for Autonomous Journal Validation Across Enterprise ERP Systems</a></h3><span class="kind">Preprint</span><p>Mar 2026</p></li>
+  <li><h3><a href="https://doi.org/10.5281/zenodo.21609998">A Governed Ledger Determination Framework for Operational Transactions in SAP S/4HANA</a></h3><span class="kind">Preprint</span><p>Jul 2026</p></li>
+  <li><h3><a href="https://doi.org/10.5281/zenodo.19475633">A Unified Multi-GAAP Modern Accounting Framework Across Enterprise ERP Systems</a></h3><span class="kind">Preprint</span><p>Apr 2026</p></li>
+  <li><h3><a href="https://doi.org/10.5281/zenodo.19210962">Autonomous Financial Close: An AI-Driven Continuous Accounting Framework for Enterprise Systems</a></h3><span class="kind">Preprint</span><p>Mar 2026</p></li>
+</ul>
+</section>
+
+<section id="service">
+<h2>Judging and recognition</h2>
+<ul class="pubs">
+  <li><h3>Judge, Technovation Girls 2026</h3><span class="kind">Judging</span><p>Awarded the Technovation Judge Gold Certificate of Recognition, 2026.</p></li>
+  <li><h3>Judge, 2026 Globee Awards for Business</h3><span class="kind">Judging</span><p>Globee Awards, 2026.</p></li>
+</ul>
+</section>
+
+<section id="credentials">
+<style>
+.chips{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px}
+.chips li{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:14px 16px}
+.chips strong{display:block;font-weight:700;font-size:15.5px;line-height:1.4}
+.chips span{display:block;font-family:var(--mono);font-size:12.5px;color:var(--muted);margin-top:4px}
+.edu{margin:22px 0 0;color:var(--muted);font-size:16px;max-width:68ch}
+</style>
+<h2>Certifications and education</h2>
+<ul class="chips">
+  <li><strong>SAP Certified Application Associate, SAP S/4HANA for Financial Accounting (1809)</strong><span>SAP</span></li>
+  <li><strong>SAP Certified Application Associate, Management Accounting (CO) with SAP ERP 6.0 EHP4</strong><span>SAP · FEB 2014</span></li>
+  <li><strong>SAP Certified Application Associate, Financial Accounting with SAP ERP 6.0 EHP4</strong><span>SAP · DEC 2013</span></li>
+  <li><strong>ITIL Foundation Certificate in IT Service Management</strong><span>APMG International · JUN 2012</span></li>
+  <li><strong>Gain Experience with a System Conversion to SAP S/4HANA</strong><span>openSAP course · NOV 2021</span></li>
+  <li><strong>Gain Experience with Business Partner for SAP S/4HANA Conversion</strong><span>openSAP course · OCT 2021</span></li>
+  <li><strong>Intelligent Spend Management Using SAP Concur</strong><span>openSAP course · JUN 2022</span></li>
+</ul>
+<p class="edu">Master of Business Administration (Finance) and Bachelor of Commerce (Computers), Sri Krishnadevaraya University, Anantapur.</p>
+</section>
+
+</main>
+
+<footer class="wrap">
+<style>
+footer{margin-top:40px;padding:26px 20px 56px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+</style>
+<p>Views on this page are my own and not those of my employer.</p>
+</footer>
+
+</body>
+</html>
