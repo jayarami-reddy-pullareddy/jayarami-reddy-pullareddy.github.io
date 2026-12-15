@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jayarami-reddy-pullareddy.github.io/sitemap.xml
